@@ -1,0 +1,13 @@
+---
+layout: default
+title : Projects
+navbar_title: Projects
+---
+
+{% assign project_items = site.showcase | where: "group", "projects" | where: "show", true | sort: "date" | reverse %}
+
+{% for item in project_items %}
+<article class="project{% if forloop.first %} project-first{% endif %}">
+    {{ item.content }}
+</article>
+{% endfor %}

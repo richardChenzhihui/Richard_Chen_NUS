@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>DivScore: Zero-Shot Detection of LLM-Generated Text in Specialized Domains - Zhihui Chen</title>
+    <meta name="description" content="Zhihui Chen — PhD student at NUS researching medical foundation models.">
+    <meta name="theme-color" content="#0a0c12">
+    <meta property="og:title" content="DivScore: Zero-Shot Detection of LLM-Generated Text in Specialized Domains - Zhihui Chen">
+    <meta property="og:description" content="Zhihui Chen — PhD student at NUS researching medical foundation models.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c2024'/%3E%3Ctext x='32' y='44' font-family='-apple-system,Helvetica,sans-serif' font-size='32' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EZ%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="/assets/css/global.css">
+</head>
+<body>
+    <nav class="site-nav">
+    <div class="container nav-inner">
+        <a class="nav-brand" href="/">
+            <span class="lang-en">Zhihui Chen</span>
+            <span class="lang-zh d-none">陈致晖</span>
+        </a>
+        <div class="nav-links">
+            
+            
+            
+            
+            <a class="nav-link" href="/">
+                <span class="lang-en">Home</span>
+                <span class="lang-zh d-none">首页</span>
+            </a>
+            
+            
+            
+            
+            
+            <a class="nav-link" href="/showcase">
+                <span class="lang-en">Projects</span>
+                <span class="lang-zh d-none">项目展示</span>
+            </a>
+            
+            <button id="lang-toggle" type="button" aria-label="Switch to English">
+                <span aria-hidden="true">文 / A</span>
+                <span class="lang-en">中文</span>
+                <span class="lang-zh d-none">English</span>
+            </button>
+        </div>
+    </div>
+</nav>
+
+    <main class="container">
+        <style>
+.pubpage-head { padding-top: 44px; }
+.pubpage-head h1 { font-size: 21px; line-height: 1.45; margin-bottom: 8px; }
+.pubpage-venue { font-family: var(--mono); font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--faint); margin-bottom: 8px; }
+.pubpage-authors { font-size: 13.5px; color: var(--body); margin-bottom: 4px; }
+.pubpage-authors strong { color: var(--ink); }
+.pubpage-logos { display: flex; gap: 22px; align-items: center; margin: 10px 0 14px; }
+.pubpage-logos img { height: 34px; width: auto; }
+.pubpage-links { font-family: var(--mono); font-size: 11.5px; margin-bottom: 6px; }
+.pubpage-links a { margin-right: 1.4em; }
+.pubpage-section h2 {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--faint);
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 7px;
+    margin: 40px 0 16px;
+}
+.pubpage-section h3 {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--faint);
+    margin: 22px 0 8px;
+}
+.pubpage-section p, .pubpage-section li { font-size: 14px; line-height: 1.7; }
+.pubpage-section ul, .pubpage-section ol { padding-left: 1.25em; margin-bottom: .9em; }
+.pubpage-figure { margin: 22px 0; text-align: center; }
+.pubpage-figure img {
+    display: block;
+    max-width: 100%;
+    margin: 0 auto;
+    border: 1px solid var(--rule-soft);
+    border-radius: 2px;
+}
+.pubpage-figure .caption { font-size: 12.5px; color: var(--faint); margin-top: 7px; }
+.pubpage-insights { list-style: none; padding: 0; margin: 0; }
+.pubpage-insights li {
+    font-size: 14px;
+    line-height: 1.65;
+    padding: 9px 0;
+    border-bottom: 1px solid var(--rule-soft);
+}
+.pubpage-insights li:last-child { border-bottom: 0; }
+.citation-box {
+    background: #f7f7f7;
+    border: 1px solid var(--rule-soft);
+    border-radius: 2px;
+    padding: 14px 16px;
+    font-family: var(--mono);
+    font-size: 11.5px;
+    line-height: 1.6;
+    overflow-x: auto;
+    white-space: pre;
+}
+</style>
+
+<div class="pubpage-head">
+    <h1>
+        <span class="lang-en">DivScore: Zero-Shot Detection of LLM-Generated Text in Specialized Domains</span>
+        <span class="lang-zh d-none">DivScore：在专业领域中零样本检测大模型生成文本</span>
+    </h1>
+    <p class="pubpage-venue">
+        <span class="lang-en">EMNLP 2025 Main Conference</span>
+        <span class="lang-zh d-none">EMNLP 2025 主会议</span>
+    </p>
+    <p class="pubpage-authors">
+        <strong>Zhihui Chen</strong><sup>1</sup>,
+        <strong>Kai He</strong><sup>1</sup>,
+        <strong>Yucheng Huang</strong><sup>2</sup>,
+        <strong>Yunxiao Zhu</strong><sup>3</sup>,
+        <strong>Mengling Feng</strong><sup>1†</sup>
+    </p>
+    <div class="pubpage-logos">
+        <img src="/assets/images/badges/NUS.png" alt="National University of Singapore">
+        <img src="/assets/images/badges/CU.png" alt="The Chinese University of Hong Kong, Shenzhen">
+        <img src="/assets/images/badges/HKU.jpg" alt="The University of Hong Kong">
+    </div>
+    <p class="pubpage-links">
+        <a href="https://arxiv.org/abs/2506.06705" target="_blank" rel="noopener"><span class="lang-en">Paper</span><span class="lang-zh d-none">论文</span></a>
+        <a href="https://github.com/richardChenzhihui/DivScore" target="_blank" rel="noopener"><span class="lang-en">Code</span><span class="lang-zh d-none">代码</span></a>
+    </p>
+</div>
+
+<div class="pubpage-section">
+    <h2><span class="lang-en">Abstract</span><span class="lang-zh d-none">摘要</span></h2>
+    <p class="lang-en">
+        Detecting LLM-generated text in <strong>specialized and high-stakes domains</strong> like medicine and law is crucial for combating misinformation and ensuring authenticity. However, current zero-shot detectors, while effective on general text, often fail when applied to specialized content due to domain shift. To address this, we propose <strong>DivScore</strong>, a zero-shot detection framework using <strong>normalized entropy-based scoring</strong> and <strong>domain knowledge distillation</strong> to robustly identify LLM-generated text in specialized domains. DivScore consistently outperforms state-of-the-art detectors, with <strong>14.4% higher AUROC</strong> and <strong>64.0% higher TPR</strong> at 0.1% FPR threshold.
+    </p>
+    <p class="lang-zh d-none">
+        在医学和法律等专业高风险领域检测大语言模型生成的文本对于打击错误信息和确保真实性至关重要。然而，现有的零样本检测器虽然在通用场景表现良好，但在面对专业领域内容时常因领域迁移带来的分布偏移而失效。为此，我们提出 <strong>DivScore</strong>，一个结合<strong>归一化熵评分</strong>与<strong>领域知识蒸馏</strong>的零样本检测框架，能够稳健识别专业领域中的大模型生成文本。DivScore 在多个基准上均显著领先现有方法，<strong>AUROC 提升 14.4%</strong>，在 <strong>0.1% FPR</strong> 阈值下召回率提升 <strong>64.0%</strong>。
+    </p>
+</div>
+
+<div class="pubpage-section">
+    <h2><span class="lang-en">Method Overview</span><span class="lang-zh d-none">方法概览</span></h2>
+
+    <div class="lang-en">
+        <p>
+            DivScore addresses the challenge of detecting LLM-generated text in specialized domains through a novel two-stage approach:
+        </p>
+        <ol>
+            <li><strong>Domain Knowledge Distillation:</strong> We fine-tune a general-purpose LLM (teacher model) on domain-specific texts using knowledge distillation, creating a domain-adapted student model M*.</li>
+            <li><strong>Normalized Entropy Scoring:</strong> For a given text, we compute the KL divergence between the probability distributions of the general model M and the domain-adapted model M*. This divergence, normalized by text entropy, serves as a detection score.</li>
+        </ol>
+        <p>
+            The key insight is that human-written text shows consistent entropy patterns across both models, while LLM-generated text exhibits significant divergence when evaluated by domain-adapted models.
+        </p>
+    </div>
+
+    <div class="lang-zh d-none">
+        <p>
+            DivScore 通过两阶段方法解决专业领域中大模型生成文本的检测难题：
+        </p>
+        <ol>
+            <li><strong>领域知识蒸馏：</strong>我们使用领域特定文本对通用 LLM（教师模型）进行知识蒸馏微调，创建领域适配的学生模型 M*。</li>
+            <li><strong>归一化熵评分：</strong>对于给定文本，计算通用模型 M 与领域适配模型 M* 输出概率分布的 KL 散度。该散度经文本熵归一化后作为检测分数。</li>
+        </ol>
+        <p>
+            核心洞察在于：人类撰写的文本在两个模型下表现出一致的熵模式，而大模型生成的文本在领域适配模型评估时会呈现显著偏差。
+        </p>
+    </div>
+
+    <div class="pubpage-figure">
+        <img src="/assets/images/publications/divscore/method-web.jpg" alt="DivScore Method" loading="lazy">
+        <p class="caption">
+            <span class="lang-en">DivScore framework illustration showing domain knowledge distillation and detection scoring process.</span>
+            <span class="lang-zh d-none">图示：DivScore 框架展示领域知识蒸馏和检测评分流程。</span>
+        </p>
+    </div>
+
+    <h3><span class="lang-en">Method properties</span><span class="lang-zh d-none">方法特性</span></h3>
+    <ul class="pubpage-insights">
+        <li>
+            <strong><span class="lang-en">Domain Adaptation:</span><span class="lang-zh d-none">领域自适应：</span></strong>
+            <span class="lang-en">Captures domain-specific language patterns through knowledge distillation, making it robust to distribution shift.</span>
+            <span class="lang-zh d-none">通过知识蒸馏捕获领域特定语言模式，对分布偏移具有鲁棒性。</span>
+        </li>
+        <li>
+            <strong><span class="lang-en">Zero-Shot Detection:</span><span class="lang-zh d-none">零样本检测：</span></strong>
+            <span class="lang-en">No need for labeled detection training data - works directly on new specialized domains.</span>
+            <span class="lang-zh d-none">无需标注检测训练数据，可直接应用于新的专业领域。</span>
+        </li>
+        <li>
+            <strong><span class="lang-en">Theoretical Grounding:</span><span class="lang-zh d-none">理论基础：</span></strong>
+            <span class="lang-en">Based on formal analysis of entropy divergence, providing interpretable detection signals.</span>
+            <span class="lang-zh d-none">基于熵散度的形式化分析，提供可解释的检测信号。</span>
+        </li>
+    </ul>
+</div>
+
+<div class="pubpage-section">
+    <h2><span class="lang-en">Main Results</span><span class="lang-zh d-none">主要结果</span></h2>
+    <div class="pubpage-figure">
+        <img src="/assets/images/publications/divscore/table.png" alt="Main Results Table" loading="lazy">
+        <p class="caption">
+            <span class="lang-en">Main results showing DivScore significantly outperforms baselines across multiple specialized domains.</span>
+            <span class="lang-zh d-none">主要结果表明，DivScore 在多个专业领域显著领先基线方法。</span>
+        </p>
+    </div>
+</div>
+
+<div class="pubpage-section">
+    <h2><span class="lang-en">Ablation Studies</span><span class="lang-zh d-none">消融实验</span></h2>
+
+    <p class="lang-en">Ablation PDFs (AUROC curves, entropy vs. LogRank, training epochs, generator models, distillation):</p>
+    <p class="lang-zh d-none">消融实验 PDF（AUROC 曲线、熵与 LogRank、训练轮数、生成模型、蒸馏消融）：</p>
+    <p class="pubpage-links">
+        <a href="/assets/images/publications/divscore/all_auroc_curves.pdf" target="_blank" rel="noopener"><span class="lang-en">AUROC curves</span><span class="lang-zh d-none">AUROC 曲线</span></a>
+        <a href="/assets/images/publications/divscore/entropy_vs_logrank.pdf" target="_blank" rel="noopener"><span class="lang-en">Entropy vs. LogRank</span><span class="lang-zh d-none">熵与 LogRank</span></a>
+        <a href="/assets/images/publications/divscore/epoch_ablation_auroc.pdf" target="_blank" rel="noopener"><span class="lang-en">Epoch ablation</span><span class="lang-zh d-none">训练轮数消融</span></a>
+        <a href="/assets/images/publications/divscore/llm_ablation_auroc.pdf" target="_blank" rel="noopener"><span class="lang-en">LLM ablation</span><span class="lang-zh d-none">生成模型消融</span></a>
+        <a href="/assets/images/publications/divscore/w_wo_distill.pdf" target="_blank" rel="noopener"><span class="lang-en">With/without distillation</span><span class="lang-zh d-none">蒸馏消融</span></a>
+    </p>
+</div>
+
+<div class="pubpage-section">
+    <h2><span class="lang-en">Full Poster</span><span class="lang-zh d-none">完整海报</span></h2>
+    <div class="pubpage-figure">
+        <a href="/assets/images/publications/divscore/poster.jpg" target="_blank" rel="noopener">
+            <img src="/assets/images/publications/divscore/poster-web.jpg" alt="DivScore Poster" loading="lazy">
+        </a>
+        <p class="caption">
+            <span class="lang-en">Click image to view in full size</span>
+            <span class="lang-zh d-none">点击图片查看大图</span>
+        </p>
+    </div>
+</div>
+
+<div class="pubpage-section">
+    <h2><span class="lang-en">Findings</span><span class="lang-zh d-none">主要发现</span></h2>
+    <ul class="pubpage-insights">
+        <li>
+            <strong><span class="lang-en">Domain Shift Challenge:</span><span class="lang-zh d-none">领域分布偏移挑战：</span></strong>
+            <span class="lang-en">Existing zero-shot detectors fail on specialized domains due to distribution mismatch between general and domain-specific text.</span>
+            <span class="lang-zh d-none">通用零样本检测器在专业领域因通用文本与领域文本的分布差异而表现不佳。</span>
+        </li>
+        <li>
+            <strong><span class="lang-en">Normalized Entropy is Key:</span><span class="lang-zh d-none">归一化熵评分是关键：</span></strong>
+            <span class="lang-en">Comparing entropy between general and domain-adapted models provides robust detection signals across different specialized domains.</span>
+            <span class="lang-zh d-none">比较通用模型与领域化模型的熵，可在不同专业场景提供稳健的检测信号。</span>
+        </li>
+        <li>
+            <strong><span class="lang-en">Knowledge Distillation Matters:</span><span class="lang-zh d-none">领域知识蒸馏至关重要：</span></strong>
+            <span class="lang-en">Domain-adapted models significantly improve detection accuracy, with 14.4% higher AUROC compared to baselines.</span>
+            <span class="lang-zh d-none">领域化模型显著提升检测精度，相比基线 AUROC 提升 14.4%。</span>
+        </li>
+        <li>
+            <strong><span class="lang-en">Strong Robustness:</span><span class="lang-zh d-none">鲁棒性强：</span></strong>
+            <span class="lang-en">DivScore maintains high performance under adversarial attacks and across different LLM generators, achieving 64.0% higher TPR at 0.1% FPR.</span>
+            <span class="lang-zh d-none">在对抗环境和不同生成模型下，DivScore 仍能在 0.1% FPR 下实现 64.0% 更高的召回率。</span>
+        </li>
+    </ul>
+</div>
+
+<div class="pubpage-section">
+    <h2><span class="lang-en">Citation</span><span class="lang-zh d-none">引用</span></h2>
+    <p>
+        <span class="lang-en">If you find our work useful, please cite:</span>
+        <span class="lang-zh d-none">如果这项工作对您有帮助，请引用：</span>
+    </p>
+    <div class="citation-box">@inproceedings{chen2025divscore,
+  title     = {DivScore: Zero-Shot Detection of LLM-Generated Text in Specialized Domains},
+  author    = {Chen, Zhihui and He, Kai and Huang, Yucheng and Zhu, Yunxiao and Feng, Mengling},
+  booktitle = {Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing},
+  year      = {2025}
+}</div>
+</div>
+
+<div class="pubpage-section">
+    <p>
+        <span class="lang-en">For questions or collaboration, please contact:</span>
+        <span class="lang-zh d-none">如需合作或有疑问，请联系：</span>
+        <a href="mailto:zhihui.chen@u.nus.edu">zhihui.chen@u.nus.edu</a>
+    </p>
+</div>
+
+    </main>
+    <footer class="footer">
+    <div class="container">
+        <div>
+            <span class="lang-en">&copy; 2026 Zhihui Chen &middot; Updated Nov 2026</span>
+            <span class="lang-zh d-none">&copy; 2026 陈致晖 &middot; 更新于 2026 年 11 月</span>
+        </div>
+        <div>
+            <span class="lang-en">Template: <a href="https://github.com/luost26/academic-homepage" target="_blank" rel="noopener">academic-homepage</a></span>
+            <span class="lang-zh d-none">模板：<a href="https://github.com/luost26/academic-homepage" target="_blank" rel="noopener">academic-homepage</a></span>
+        </div>
+    </div>
+</footer>
+
+    <script src="/assets/js/language_switcher.js"></script>
+</body>
+</html>

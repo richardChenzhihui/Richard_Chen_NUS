@@ -1,0 +1,176 @@
+primary_name: "Zhihui Chen"
+secondary_name: ""
+navbar_name: "Zhihui Chen"
+
+positions:
+- name: Ph.D. Student in Artificial Intelligence, National University of Singapore
+
+email: "zhihui.chen@u.nus.edu"
+cv_link: /assets/files/Zhihui-Chen-CV-EN.pdf
+gscholar: G_JnDUgAAAAJ
+github: richardChenzhihui
+# twitter: your_twitter_id
+# wechat_qrcode: /assets/images/etc/wechat.jpg
+# wechat_prompt: >-
+#   Please tell me your <strong>name</strong> and <strong>affiliation</strong> (current or past) when adding my wechat. Thanks!
+# linkedin: richard-chen~  # placeholder slug — fill in the real LinkedIn vanity URL, then uncomment
+# orcid: 0000-0000-0000-0000
+
+short_bio_text_justify: false
+short_bio: >-
+  <p>
+    PhD student in Artificial Intelligence at the National University of Singapore, advised by
+    <a href="https://www.mornin-feng.com/" target="_blank">Prof. Mengling Feng</a>.
+    Research focus: <strong>medical foundation models</strong>.
+    Previously interned at ByteDance (VLM post-training; Farsight) and StepFun (StepAudio2.5).
+    Offer from Qwen (Alibaba Tongyi) &middot; selected for Tencent&rsquo;s Qingyun Program.
+  </p>
+
+hero_summary: >-
+  PhD student at NUS researching medical foundation models.
+
+impact_areas:
+  - label: "Research Focus"
+    title: "Medical Foundation Models"
+    summary: >-
+      Building and evaluating LLMs for medicine: interpretable medical deepfake detection (MedForge), medical image editing (Med-Banana), and AI-generated text detection (DivScore).
+
+portrait_url: /assets/images/photos/portrait-crop.jpg
+portrait_caption: >-
+
+education:
+- name: National University of Singapore
+  logo: /assets/images/badges/NUS.png
+  position: Ph.D. in Artificial Intelligence
+  dept: "Medical Foundation Models · AI for Healthcare"
+  date: Jan. 2025 - present
+- name: The University of Hong Kong
+  logo: /assets/images/badges/HKU.jpg
+  position: M.Sc. in Artificial Intelligence
+  date: Sep. 2022 - Jul. 2024
+- name: The Chinese University of Hong Kong, Shenzhen
+  logo: /assets/images/badges/CU.png
+  position: B.Sc. in Statistics, Data Science Stream
+  date: Sep. 2018 - May. 2022
+
+experience:
+- name: Alibaba Tongyi Lab · Qwen
+  logo: /assets/images/badges/Qwen.png
+  position: "Qwen Foundation Model Research Intern — offer received"
+  dept: "Qwen foundation model team · mid-training & post-training"
+  date: 2026
+
+- name: Tencent · Qingyun Program
+  logo: /assets/images/badges/Tencent-Qingyun.svg
+  position: "Qingyun Program (青云计划) — Elite Research Talent, selected"
+  dept: "Elite research talent track · game-AI × LLM agent research"
+  date: 2026
+
+- name: ByteDance · Data Foundation Model (Data 业务基模)
+  logo: /assets/images/badges/ByteDance.svg
+  position: VLM Post-Training Research Intern
+  dept: "VLM post-training on 100&times;H100"
+  points:
+  - "Farsight: future-discounted visual credit assignment for VLM RL — first author, ICLR 2026 submission"
+  - "Tool use, long-horizon RLVR, reward design &amp; evaluation loops"
+  - "Trajectory curation &amp; failure attribution for online / offline RL"
+  date: May 2026 - Sep 2026
+
+- name: StepFun (阶跃星辰)
+  logo: /assets/images/badges/StepFun.png
+  position: Speech Foundation Model Research Intern
+  dept: "StepAudio2.5 foundation-model pre-training data"
+  points:
+  - "Corpus governance: segmentation, transcription alignment, dedup, quality filtering"
+  - "Dialect cleanup (Hakka / Teochew / Cantonese), emotion &amp; scene tag schemas"
+  date: Mar. 2025 - Jul. 2025
+
+- name: AQUMON (Hong Kong)
+  logo: /assets/images/badges/AQUMON.png
+  position: Quant Trading Agent Intern
+  dept: "LangChain agent over Futu OpenAPI — real-time quotes &amp; automated execution"
+  date: Jan. 2025 - Mar. 2025
+
+- name: NUS Business School
+  logo: /assets/images/badges/NUS.png
+  position: Teaching Assistant — "Generative AI and LLM"
+  dept: "Pre-training, SFT &amp; RLHF tutorials"
+  date: Feb. 2024 - Apr. 2024
+
+awards:
+- name: "Tencent Cloud Quant Infrastructure Grant — USD 1,000 cloud credits"
+  date: 2026
+- name: MiniMax Cowork Team Fellowship, USD 4,500 compute grant
+  date: 2026
+- name: Full Ph.D. Scholarship, National University of Singapore
+  date: 2025
+- name: Outstanding College Graduate (Top 5%), CUHK-Shenzhen
+  date: 2022
+- name: Undergraduate Research Excellence Award, CUHK-Shenzhen
+  date: 2021
+
+academic_service:
+- name: "40+ reviews — ACL · NeurIPS · IJCAI · IEEE TAFFC · ACM TIST"
+  date: 2024 - 2026
+- name: "Program Committee, LASS 2026 Workshop @ ACM CIKM 2026 (Rome)"
+  date: 2026
+- name: Session Chair, ACL 2026 Main
+  date: 2026
+
+skills:
+  - group: "Agentic Mid- & Post-Training"
+    items:
+      - "Agentic mid-training · RLHF / RLVR pipeline design · DPO & reward modeling"
+      - "Self-generated trajectory data, execution-verified filtering, feedback into training"
+      - "Verifier and eval-loop design · SFT curriculum"
+  - group: "Coding Agents & Self-Improvement"
+    items:
+      - "Coding agent harness · sandboxed execution, unit-test & compiler feedback as reward"
+      - "Recursive self-improvement loops: propose → execute → verify → retrain"
+      - "ReAct agent harness · LangChain orchestration & tool-calling"
+      - "Vision-in-the-Loop verification, budgeted retries & failure attribution"
+      - "Kimi-K2 / MiniMax-M3 / Qwen3-VL / GPT integration"
+  - group: "Serving & Foundations"
+    items:
+      - "vLLM / SGLang · llama.cpp GGUF quantization · Docker / FastAPI"
+      - "Python · PyTorch · HuggingFace Transformers · Linux · Git"
+      - "English (TOEFL 106, GRE 320) · Mandarin · Cantonese"
+
+github_username: richardChenzhihui
+github_projects:
+  - name: OfficeBuddy
+    url: https://github.com/richardChenzhihui/OfficeBuddy
+    stars: "53"
+    lang: Python
+    tag: "Vision-in-the-Loop"
+    desc: "Edits Word/Excel from natural language, then audits every real-Office render with an independent visual verifier."
+  - name: ACL2026-MedForge
+    url: https://github.com/richardChenzhihui/ACL2026-MedForge
+    stars: "10"
+    lang: Python
+    tag: "ACL 2026"
+    desc: "Interpretable medical deepfake detection — Localize-then-Analyze reasoning + Forgery-aware GSPO."
+  - name: med-banana-50k
+    url: https://github.com/richardChenzhihui/med-banana-50k
+    stars: "71"
+    lang: Python
+    tag: "EMNLP 2026"
+    desc: "Agentic post-training for medical image editing from success-and-failure trajectories."
+  - name: DivScore
+    url: https://github.com/richardChenzhihui/DivScore
+    stars: "9"
+    lang: Python
+    tag: "EMNLP 2025"
+    desc: "Zero-shot LLM-text detection via normalized entropy scoring and knowledge distillation."
+  - name: ai-top-conf-2026-survey
+    url: https://github.com/richardChenzhihui/ai-top-conf-2026-survey
+    stars: "—"
+    lang: Python
+    tag: "Research Tooling"
+    desc: "15,800 CVPR / ICLR / NeurIPS papers auto-classified by topic, with survey tables."
+  - name: ShieldDocs
+    url: https://github.com/richardChenzhihui/ShieldDocs
+    stars: "1"
+    lang: Python
+    tag: "Legal AI"
+    desc: "Localized LLM-driven document anonymization for privacy-sensitive legal workflows."

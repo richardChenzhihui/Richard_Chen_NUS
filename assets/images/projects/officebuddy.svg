@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Inter,'Helvetica Neue',Arial,sans-serif">
+  <rect width="640" height="360" fill="#f5f3ee"/>
+  <g fill="none" stroke="#d9d5ca" stroke-width="1">
+    <path d="M0 60H640M0 300H640"/>
+  </g>
+  <text x="40" y="42" fill="#9a7a3f" font-size="12" letter-spacing="2.2" font-family="'JetBrains Mono',monospace">VERIFIER IN THE LOOP</text>
+  <text x="40" y="106" fill="#15171b" font-size="33" font-family="Newsreader,Georgia,serif">OfficeBuddy</text>
+
+  <g stroke="#b9b4a6" stroke-width="1" fill="none">
+    <path d="M96 196h72M256 196h72M416 196h72"/>
+    <path d="M168 192l8 4-8 4M328 192l8 4-8 4M488 192l8 4-8 4" stroke="#8f8a7c"/>
+    <path d="M556 196h20a12 12 0 0 1 12 12v46a12 12 0 0 1-12 12H76a12 12 0 0 1-12-12v-46a12 12 0 0 1 12-12h4" stroke-dasharray="3 4"/>
+    <path d="M84 200l-8-4 8-4" stroke="#8f8a7c" stroke-dasharray="0"/>
+  </g>
+
+  <g font-size="14.5" fill="#41464f" text-anchor="middle">
+    <g stroke="#c9c4b6" fill="#ffffff">
+      <rect x="40" y="176" width="56" height="40" rx="3"/>
+      <rect x="200" y="176" width="56" height="40" rx="3"/>
+      <rect x="360" y="176" width="56" height="40" rx="3"/>
+      <rect x="520" y="176" width="80" height="40" rx="3"/>
+    </g>
+    <text x="68" y="201">Plan</text>
+    <text x="228" y="201">Act</text>
+    <text x="388" y="201">Render</text>
+    <text x="560" y="201">Verify</text>
+  </g>
+
+  <text x="320" y="288" fill="#767b85" font-size="13" text-anchor="middle" font-family="'JetBrains Mono',monospace" letter-spacing="0.6">repair and retry until the render passes audit</text>
+  <text x="40" y="332" fill="#9ca1aa" font-size="12.5" font-family="'JetBrains Mono',monospace" letter-spacing="1.4">OPEN SOURCE  ·  WORD &amp; EXCEL  ·  MODEL AGNOSTIC</text>
+</svg>
