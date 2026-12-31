@@ -30,8 +30,8 @@ date: 2026-08-18 00:01:00 +0800
     <li data-en="Latency and jitter benchmarking of a trading loop across APAC regions, measured against a public-internet baseline" data-zh="在亚太多区域上对交易链路做延迟与抖动基准测试，并与公网基线对比">
         Latency and jitter benchmarking of a trading loop across APAC regions, measured against a public-internet baseline
     </li>
-    <li data-en="Backtesting and agent-rollout runs that extend the <a href=&quot;/showcase.html#projects&quot;>Quant Trading Agent</a> built at AQUMON — LangChain orchestration over Futu OpenAPI real-time data and automated execution" data-zh="在 <a href=&quot;/showcase.html#projects&quot;>Quant Trading Agent</a>（AQUMON 期间开发，基于 LangChain 编排、对接 Futu OpenAPI 实时行情与自动下单）之上开展回测与 Agent rollout">
-        Backtesting and agent-rollout runs that extend the <a href="/showcase.html#projects">Quant Trading Agent</a> built at AQUMON — LangChain orchestration over Futu OpenAPI real-time data and automated execution
+    <li data-en="Backtesting and agent-rollout runs that extend the <a href=&quot;{{ '/showcase.html#projects' | relative_url }}&quot;>Quant Trading Agent</a> built at AQUMON — LangChain orchestration over Futu OpenAPI real-time data and automated execution" data-zh="在 <a href=&quot;{{ '/showcase.html#projects' | relative_url }}&quot;>Quant Trading Agent</a>（AQUMON 期间开发，基于 LangChain 编排、对接 Futu OpenAPI 实时行情与自动下单）之上开展回测与 Agent rollout">
+        Backtesting and agent-rollout runs that extend the <a href="{{ '/showcase.html#projects' | relative_url }}">Quant Trading Agent</a> built at AQUMON — LangChain orchestration over Futu OpenAPI real-time data and automated execution
     </li>
     <li data-en="Serving experiments for agentic post-training workloads where decision latency, not throughput, is the binding constraint" data-zh="面向 Agentic 后训练工作负载的推理部署实验——瓶颈在决策延迟而非吞吐">
         Serving experiments for agentic post-training workloads where decision latency, not throughput, is the binding constraint

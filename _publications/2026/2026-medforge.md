@@ -27,12 +27,12 @@ authors:
   - Mengling Feng#
 links:
   Paper: https://arxiv.org/abs/2603.18577
-  Project Page: /publications/medforge.html
+  Project Page: https://richardchenzhihui.github.io/Richard_Chen_NUS/publications/medforge.html
   Model: https://huggingface.co/RichardChenZH/MedForge-Reasoner
   Dataset: https://huggingface.co/datasets/RichardChenZH/MedForge-90K
 links_zh:
   论文: https://arxiv.org/abs/2603.18577
-  项目页面: /publications/medforge.html
+  项目页面: https://richardchenzhihui.github.io/Richard_Chen_NUS/publications/medforge.html
   模型: https://huggingface.co/RichardChenZH/MedForge-Reasoner
   数据集: https://huggingface.co/datasets/RichardChenZH/MedForge-90K
 ---

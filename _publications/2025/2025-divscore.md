@@ -27,9 +27,9 @@ authors:
 links:
   Paper: https://aclanthology.org/2025.emnlp-main.971/
   Code: https://github.com/richardChenzhihui/DivScore
-  Project Page: /publications/divscore.html
+  Project Page: https://richardchenzhihui.github.io/Richard_Chen_NUS/publications/divscore.html
 links_zh:
   论文: https://aclanthology.org/2025.emnlp-main.971/
   代码: https://github.com/richardChenzhihui/DivScore
-  项目页面: /publications/divscore.html
+  项目页面: https://richardchenzhihui.github.io/Richard_Chen_NUS/publications/divscore.html
 ---

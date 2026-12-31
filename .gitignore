@@ -1,6 +1,5 @@
-# _site/ 
-# 注释掉以允许 GitHub Actions 提交构建结果
-# EdgeOne Pages 将直接使用构建好的 _site 目录
+# Jekyll build output: deployed to GitHub Pages as a workflow artifact, not committed.
+_site/
 .sass-cache/
 .jekyll-cache/
 .jekyll-metadata

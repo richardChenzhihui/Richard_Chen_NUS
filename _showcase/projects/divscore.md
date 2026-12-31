@@ -67,7 +67,7 @@ date: 2025-08-20 00:01:00 +0800
 </ul>
 
 <figure>
-    <img src="/assets/images/publications/divscore/poster-web.jpg" alt="DivScore poster">
+    <img src="{{ '/assets/images/publications/divscore/poster-web.jpg' | relative_url }}" alt="DivScore poster">
     <figcaption data-en="DivScore poster at EMNLP 2025" data-zh="DivScore 在 EMNLP 2025 的海报">DivScore poster at EMNLP 2025</figcaption>
 </figure>
 

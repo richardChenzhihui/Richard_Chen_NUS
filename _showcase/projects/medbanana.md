@@ -48,7 +48,7 @@ date: 2026-06-29 00:01:00 +0800
 </table>
 
 <figure>
-    <img src="/assets/images/covers/medbanana_cover.png" alt="Med-Banana-80K samples">
+    <img src="{{ '/assets/images/covers/medbanana_cover.png' | relative_url }}" alt="Med-Banana-80K samples">
     <figcaption data-en="Med-Banana-80K samples" data-zh="Med-Banana-80K 样例">Med-Banana-80K samples</figcaption>
 </figure>
 

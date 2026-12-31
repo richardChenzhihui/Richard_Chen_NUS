@@ -68,7 +68,7 @@ date: 2026-06-30 00:01:00 +0800
 </table>
 
 <figure>
-    <img src="/assets/images/publications/medforge/fig1.png" alt="MedForge framework">
+    <img src="{{ '/assets/images/publications/medforge/fig1.png' | relative_url }}" alt="MedForge framework">
     <figcaption data-en="MedForge framework" data-zh="MedForge 框架">MedForge framework</figcaption>
 </figure>
 
@@ -77,5 +77,5 @@ date: 2026-06-30 00:01:00 +0800
     <a href="https://huggingface.co/spaces/RichardChenZH/medforge-medical-deepfake-detector" target="_blank" rel="noopener"><span data-en="Demo" data-zh="体验 Demo">Demo</span></a>
     <a href="https://huggingface.co/RichardChenZH/MedForge-Reasoner" target="_blank" rel="noopener"><span data-en="Model" data-zh="模型">Model</span></a>
     <a href="https://huggingface.co/datasets/RichardChenZH/MedForge-90K" target="_blank" rel="noopener"><span data-en="Dataset" data-zh="数据集">Dataset</span></a>
-    <a href="/publications/medforge.html"><span data-en="Project page" data-zh="项目页面">Project page</span></a>
+    <a href="{{ '/publications/medforge.html' | relative_url }}"><span data-en="Project page" data-zh="项目页面">Project page</span></a>
 </p>

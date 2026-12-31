@@ -25,10 +25,10 @@ links:
   Paper: https://arxiv.org/abs/2511.00801
   Code: https://github.com/richardChenzhihui/med-banana-50k/
   Dataset: https://huggingface.co/datasets/RichardChenZH/Med-Banana-80K
-  Project Page: /showcase.html#projects
+  Project Page: https://richardchenzhihui.github.io/Richard_Chen_NUS/showcase.html#projects
 links_zh:
   论文: https://arxiv.org/abs/2511.00801
   代码: https://github.com/richardChenzhihui/med-banana-50k/
   数据集: https://huggingface.co/datasets/RichardChenZH/Med-Banana-80K
-  项目页面: /showcase.html#projects
+  项目页面: https://richardchenzhihui.github.io/Richard_Chen_NUS/showcase.html#projects
 ---
