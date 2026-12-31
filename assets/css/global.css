@@ -316,11 +316,11 @@ html[lang="en"]    .lang-zh { display: none; }
     .news-item { grid-template-columns: 1fr; gap: 1px; }
 }
 
-/* Research directions: two glass cards */
+/* Research directions: three glass cards */
 
 #research {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(3, 1fr);
     gap: 14px;
 }
 #research .section-title { grid-column: 1 / -1; }
@@ -349,6 +349,10 @@ html[lang="en"]    .lang-zh { display: none; }
 .research-title { font-size: 16.5px; font-weight: 680; margin-bottom: 6px; }
 
 .research-summary { font-size: 13.5px; color: var(--muted); max-width: 60ch; margin: 0; line-height: 1.65; }
+
+@media (max-width: 1000px) {
+    #research { grid-template-columns: 1fr 1fr; }
+}
 
 @media (max-width: 760px) {
     #research { grid-template-columns: 1fr; }

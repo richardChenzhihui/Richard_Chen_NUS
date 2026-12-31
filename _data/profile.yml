@@ -21,17 +21,25 @@ short_bio: >-
   <p>
     PhD student in Artificial Intelligence at the National University of Singapore, advised by
     <a href="https://www.mornin-feng.com/" target="_blank">Prof. Mengling Feng</a>.
-    Research focus: <strong>medical foundation models</strong>.
-    Previously interned at ByteDance (VLM post-training; Farsight) and StepFun (StepAudio2.5).
+    Research focus: <strong>LLM post-training, RSI, and medical intelligence</strong>.
+    Currently doing RSI post-training research at Zhipu AI; previously interned at ByteDance (VLM post-training) and StepFun (speech foundation model, StepAudio2.5).
     Offer from Qwen (Alibaba Tongyi) &middot; selected for Tencent&rsquo;s Qingyun Program.
   </p>
 
 hero_summary: >-
-  PhD student at NUS researching medical foundation models.
+  PhD student at NUS researching LLM post-training, RSI, and medical intelligence.
 
 impact_areas:
   - label: "Research Focus"
-    title: "Medical Foundation Models"
+    title: "LLM Post-Training"
+    summary: >-
+      Reinforcement-learning post-training for LLMs and VLMs: visual credit assignment (Farsight), forgery-aware reinforcement learning (MedForge), and agentic post-training from success-and-failure trajectories (Med-Banana).
+  - label: "Research Focus"
+    title: "RSI"
+    summary: >-
+      Recursive self-improvement: a deployed detector that keeps improving with frozen weights (MedForge-RSI) and the editor / verifier / refiner loop (Med-Banana).
+  - label: "Research Focus"
+    title: "Medical Intelligence"
     summary: >-
       Building and evaluating LLMs for medicine: interpretable medical deepfake detection (MedForge), medical image editing (Med-Banana), and AI-generated text detection (DivScore).
 

@@ -20,17 +20,25 @@ short_bio_text_justify: false
 short_bio: >-
   <p>
     新加坡国立大学人工智能博士生，导师为
-    <a href="https://www.mornin-feng.com/" target="_blank">冯梦凌教授</a>，研究方向为<strong>医疗大模型</strong>。
-    此前在字节跳动（VLM 后训练，Farsight）、阶跃星辰（StepAudio2.5）实习。
+    <a href="https://www.mornin-feng.com/" target="_blank">冯梦凌教授</a>，研究方向为<strong>大模型后训练、模型自进化（RSI）与医疗 Intelligence</strong>。
+    目前在智谱做 RSI 后训练研究，此前在字节跳动（VLM 后训练）、阶跃星辰（语音基模 StepAudio2.5）实习。
     已获 Qwen（阿里通义）录用 &middot; 入选腾讯「青云计划」。
   </p>
 
 hero_summary: >-
-  新加坡国立大学博士生，研究方向为医疗大模型。
+  新加坡国立大学博士生，研究方向为大模型后训练、模型自进化（RSI）与医疗 Intelligence。
 
 impact_areas:
   - label: "研究方向"
-    title: "医疗大模型"
+    title: "大模型后训练"
+    summary: >-
+      大模型与视觉语言模型的强化学习后训练：视觉信用分配（Farsight）、伪造感知强化学习（MedForge）、基于成败轨迹的 Agentic 后训练（Med-Banana）。
+  - label: "研究方向"
+    title: "模型自进化（RSI）"
+    summary: >-
+      已部署的检测器在权重冻结下持续自我改进（MedForge-RSI），以及编辑器 / 验证器 / 修正器构成的递归循环（Med-Banana）。
+  - label: "研究方向"
+    title: "医疗 Intelligence"
     summary: >-
       面向医学场景的大模型构建与评测：可解释医疗 Deepfake 检测（MedForge）、医学图像编辑（Med-Banana）、AI 生成文本识别（DivScore）。
 
